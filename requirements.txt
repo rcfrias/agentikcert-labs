@@ -1,0 +1,15 @@
+# Para hacer los laboratorios. Instala solo el SDK de tu proveedor si quieres.
+openai
+anthropic
+# Para prom-m3-l4 y tool-m4-l5 (también los usa check.py) y los laboratorios que validan salidas
+pydantic[email]
+# Para prom-m4-l4 y tool-m2-l3
+jsonschema
+# Para fund-m2-l3
+pandas
+# Para costo-m1-l3
+tiktoken
+# Para los laboratorios con embeddings (ctx, emb y rag)
+numpy
+# Para eva-m5-l3
+pytest

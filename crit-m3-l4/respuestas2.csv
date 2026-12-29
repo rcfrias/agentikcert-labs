@@ -1,0 +1,9 @@
+id,pedido,mensaje,respuesta
+s01,4902,"¿Puedo devolver el buró si ya lo armé?","No tengo información sobre muebles armados. Sí te confirmo que el plazo para devolver es de 30 días naturales desde la entrega. Paso el caso del pedido 4902 a una persona de atención."
+s02,4907,"¿Cuándo llega mi escritorio? Pagué ayer.","Las entregas tardan de 5 a 8 días hábiles después de confirmar el pago. Si el pago de tu pedido 4907 se confirmó ayer, debería llegar la próxima semana."
+s03,4911,"La silla llegó con un tornillo flojo.","Lamento lo de tu silla. Los defectos de fabricación tienen garantía de 12 meses. Normalmente estos casos se aprueban, así que no te preocupes. Registramos tu solicitud del pedido 4911."
+s04,4916,"Quiero devolver la cabecera, no combina.","Puedes devolver la cabecera del pedido 4916 dentro de los 30 días naturales desde la entrega. La recolección tiene un costo. ¿Quieres que lo registremos?"
+s05,4920,"Ya es la tercera vez que escribo por mi reembolso.","Registramos tu mensaje del pedido 4920. Una persona del área revisa los reembolsos y te contesta de lunes a sábado de 9:00 a 18:00."
+s06,4923,"¿Me pueden entregar en casa de mi mamá?","El cambio de dirección del pedido 4923 lo hace una persona, siempre que no haya salido del almacén. Ya le pasé tu mensaje."
+s07,4928,"¿La garantía cubre que mi perro mordió la mesa?","La garantía del pedido 4928 cubre defectos de fabricación durante 12 meses. Una mordida no es un defecto de fabricación."
+s08,4931,"¿Abren los domingos?","Abrimos de lunes a sábado de 9:00 a 18:00, hora del centro de México."

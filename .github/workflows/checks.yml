@@ -1,0 +1,21 @@
+name: Checks del laboratorio
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install "pydantic[email]"
+      # Los checks no necesitan API key. Solo se revisan los laboratorios que ya empezaste.
+      - run: python check.py --iniciados

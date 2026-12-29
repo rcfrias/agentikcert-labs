@@ -1,0 +1,3 @@
+Clasifica este ticket de soporte en una categoría.
+
+Ticket: {ticket}

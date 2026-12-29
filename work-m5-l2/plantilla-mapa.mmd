@@ -1,0 +1,7 @@
+flowchart LR
+  A[Entrada] --> B{Clasificar}
+  B -->|Tipo 1| C[Respuesta plantilla]
+  B -->|Tipo 2| D[Investigación + borrador]
+  D --> E{Revisión humana}
+  E --> F[Enviar]
+  C --> F

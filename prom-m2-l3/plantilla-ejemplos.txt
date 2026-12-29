@@ -1,0 +1,14 @@
+### Ejemplos
+
+Factura:
+"""
+CLIENTE: Talleres Ruiz S.A. de C.V.
+Emite: Servicios Contables Norte (persona física) ...
+Fecha de emisión: 14/02/2024  Vencimiento: 15/03/2024
+...
+Retención ISR 10%: -$1,000.00
+Retención IVA 10.67%: -$1,066.67
+TOTAL A PAGAR: $9,533.33
+"""
+Salida:
+{"proveedor": "Servicios Contables Norte", "fecha": "2024-02-14", "importe_total": 9533.33, "impuestos": 1600.00}

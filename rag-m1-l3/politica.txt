@@ -1,0 +1,20 @@
+id: devoluciones-v3
+titulo: Política de devoluciones
+version: 3
+vigente_desde: 2026-03-01
+estado: vigente
+---
+## Plazo para devolver
+La persona que compró tiene 30 días naturales, contados desde la entrega, para solicitar una devolución. La solicitud se registra en la página o en cualquier sala.
+
+## Condiciones del mueble
+El mueble debe estar sin uso y con su empaque original. Los colchones solo se aceptan si conservan el sello de higiene.
+
+## Muebles hechos a la medida
+Los muebles hechos a la medida no tienen devolución por cambio de opinión. Si presentan un defecto de fabricación, se atienden conforme a la política de garantía.
+
+## Costo de la recolección
+La recolección cuesta 600 MXN y se descuenta del reembolso. No se cobra cuando la devolución se debe a un error de la tienda.
+
+## Forma y tiempo del reembolso
+El reembolso se hace a la misma forma de pago en un máximo de 10 días hábiles, contados desde que el almacén recibe y revisa el mueble.

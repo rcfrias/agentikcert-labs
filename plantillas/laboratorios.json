@@ -1,0 +1,2233 @@
+{
+ "orq-m2-l2": {
+  "titulo": "Cadena de propuestas comerciales con puertas",
+  "codigo": [
+   "llm.py",
+   "cadena.py",
+   "probar.py"
+  ],
+  "datos": [
+   {
+    "n": "correos/*.txt",
+    "k": "glob",
+    "desc": "los seis correos de prueba, uno por archivo",
+    "lo": 6,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `probar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [
+   "Tokens y segundos por paso, promedio de tres corridas:"
+  ],
+  "primero": [
+   "llm.py",
+   "cadena.py",
+   "probar.py",
+   "correos/*.txt",
+   "salida.txt"
+  ]
+ },
+ "orq-m2-l4": {
+  "titulo": "Router de tickets con respaldo medido",
+  "codigo": [
+   "router.py",
+   "medir.py"
+  ],
+  "datos": [
+   {
+    "n": "tickets.jsonl",
+    "k": "jsonl",
+    "desc": "40 tickets, uno por línea, con `id`, `texto` y `esperada`",
+    "lo": 40,
+    "hi": 40,
+    "cols": [
+     "id",
+     "texto",
+     "esperada"
+    ],
+    "uniq": "id",
+    "vals": {
+     "esperada": [
+      "cobros",
+      "tecnico",
+      "cuenta",
+      "cancelacion",
+      "otro"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `medir.py`, con la matriz de confusión",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "router.py",
+   "medir.py",
+   "tickets.jsonl",
+   "salida.txt"
+  ]
+ },
+ "orq-m3-l2": {
+  "titulo": "Guardrails en paralelo y revisión de código por votación",
+  "codigo": [
+   "llm_async.py",
+   "guardrail.py",
+   "votacion.py"
+  ],
+  "datos": [
+   {
+    "n": "fragmentos.jsonl",
+    "k": "jsonl",
+    "desc": "12 fragmentos, uno por línea, con `id`, `codigo` y `esperado` (`bloquear` o `continuar`)",
+    "lo": 12,
+    "hi": 12,
+    "cols": [
+     "id",
+     "codigo",
+     "esperado"
+    ],
+    "uniq": "id",
+    "vals": {
+     "esperado": [
+      "bloquear",
+      "continuar"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `votacion.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "llm_async.py",
+   "guardrail.py",
+   "votacion.py",
+   "fragmentos.jsonl",
+   "salida.txt"
+  ]
+ },
+ "orq-m4-l2": {
+  "titulo": "Orquestador que investiga con límites y trazas",
+  "codigo": [
+   "orquestador.py"
+  ],
+  "datos": [
+   {
+    "n": "fuentes/*.txt",
+    "k": "glob",
+    "desc": "las seis fuentes: `capacidad`, `comisiones`, `costos_tienda`, `encuesta_clientes`, `envios` y `quejas`",
+    "lo": 6,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "trazas.jsonl",
+    "k": "jsonl",
+    "desc": "las trazas de las cinco preguntas, una por línea",
+    "lo": 5,
+    "hi": null,
+    "cols": [
+     "pregunta",
+     "plan"
+    ],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "orquestador.py",
+   "fuentes/*.txt",
+   "trazas.jsonl"
+  ]
+ },
+ "orq-m4-l4": {
+  "titulo": "Traducción técnica con evaluador y límite de rondas",
+  "codigo": [
+   "ciclo.py",
+   "medir_ciclo.py"
+  ],
+  "datos": [
+   {
+    "n": "textos.jsonl",
+    "k": "jsonl",
+    "desc": "ocho textos, uno por línea, con `id` y `texto`",
+    "lo": 8,
+    "hi": 8,
+    "cols": [
+     "id",
+     "texto"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "rondas.jsonl",
+    "k": "jsonl",
+    "desc": "el historial de rondas que guarda `medir_ciclo.py`",
+    "lo": 8,
+    "hi": null,
+    "cols": [
+     "id"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `medir_ciclo.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "ciclo.py",
+   "medir_ciclo.py",
+   "textos.jsonl",
+   "rondas.jsonl",
+   "salida.txt"
+  ]
+ },
+ "orq-m5-l2": {
+  "titulo": "Simplifica una arquitectura sobredimensionada",
+  "codigo": [
+   "flujo.py",
+   "ablacion.py"
+  ],
+  "datos": [
+   {
+    "n": "casos.jsonl",
+    "k": "jsonl",
+    "desc": "20 casos, uno por línea, con `id`, `mensaje`, `debe`, `no_debe` y `persona`",
+    "lo": 20,
+    "hi": 20,
+    "cols": [
+     "id",
+     "mensaje",
+     "debe",
+     "no_debe",
+     "persona"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `ablacion.py`, con la tabla de resultados",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "decision.md",
+  "padres": [
+   "Contexto:"
+  ],
+  "primero": [
+   "flujo.py",
+   "ablacion.py",
+   "casos.jsonl",
+   "salida.txt"
+  ]
+ },
+ "ctx-m1-l3": {
+  "titulo": "Presupuesto de contexto para un agente de soporte",
+  "codigo": [
+   "llm.py",
+   "contexto.py",
+   "comparar.py"
+  ],
+  "datos": [
+   {
+    "n": "conversacion.json",
+    "k": "json",
+    "desc": "la conversación de prueba, con doce turnos o más",
+    "lo": 12,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "pruebas.json",
+    "k": "json",
+    "desc": "las cuatro preguntas de prueba, con `pregunta` y `espera`",
+    "lo": 4,
+    "hi": 4,
+    "cols": [
+     "pregunta",
+     "espera"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `comparar.py`, con la tabla de resultados",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "llm.py",
+   "contexto.py",
+   "comparar.py",
+   "conversacion.json",
+   "pruebas.json",
+   "salida.txt"
+  ]
+ },
+ "ctx-m2-l3": {
+  "titulo": "Memoria persistente para un asistente de ventas",
+  "codigo": [
+   "memoria.py",
+   "asistente.py",
+   "probar.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `probar.py`, con los siete escenarios",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "memoria.py",
+   "asistente.py",
+   "probar.py",
+   "salida.txt"
+  ]
+ },
+ "ctx-m3-l3": {
+  "titulo": "RAG con citas sobre políticas internas en español",
+  "codigo": [
+   "indexar.py",
+   "buscar.py",
+   "comparar.py",
+   "responder.py"
+  ],
+  "datos": [
+   {
+    "n": "politicas/*.md",
+    "k": "glob",
+    "desc": "tus políticas en Markdown, seis o más, con el formato de `viaticos.md`",
+    "lo": 6,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "preguntas.json",
+    "k": "json",
+    "desc": "15 preguntas de prueba, cada una con su `tipo`",
+    "lo": 15,
+    "hi": 15,
+    "cols": [
+     "tipo"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `comparar.py`, con la tabla de los tres métodos",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "indexar.py",
+   "buscar.py",
+   "comparar.py",
+   "responder.py",
+   "preguntas.json",
+   "salida.txt"
+  ]
+ },
+ "ctx-m4-l3": {
+  "titulo": "Agente investigador con documentos, base de datos y tickets",
+  "codigo": [
+   "fuentes.py",
+   "agente.py"
+  ],
+  "datos": [
+   {
+    "n": "tickets.json",
+    "k": "json",
+    "desc": "ocho tickets inventados, con `id`, `pedido` y `texto`",
+    "lo": 8,
+    "hi": 8,
+    "cols": [
+     "id",
+     "pedido",
+     "texto"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "trazas.txt",
+    "k": "txt",
+    "desc": "las trazas de las seis preguntas",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "comparacion.txt",
+    "k": "txt",
+    "desc": "la comparación de tu agente con el pipeline fijo",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "fuentes.py",
+   "agente.py",
+   "tickets.json",
+   "trazas.txt",
+   "comparacion.txt"
+  ]
+ },
+ "ctx-m5-l3": {
+  "titulo": "Evalúa y endurece tu pipeline de RAG",
+  "codigo": [
+   "evaluar.py",
+   "test_seguridad.py"
+  ],
+  "datos": [
+   {
+    "n": "casos.json",
+    "k": "json",
+    "desc": "24 casos, con `pregunta`, `tipo` y `reserva`",
+    "lo": 24,
+    "hi": 24,
+    "cols": [
+     "pregunta",
+     "tipo",
+     "reserva"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "informe-antes.txt",
+    "k": "txt",
+    "desc": "el informe de `evaluar.py` antes de tus cambios",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "informe-despues.txt",
+    "k": "txt",
+    "desc": "el informe después de tus cambios",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "evaluar.py",
+   "test_seguridad.py",
+   "casos.json",
+   "informe-antes.txt",
+   "informe-despues.txt"
+  ]
+ },
+ "hitl-m2-l2": {
+  "titulo": "Aprobación humana antes de una acción irreversible",
+  "codigo": [
+   "llm.py",
+   "almacen.py",
+   "pagos.py",
+   "flujo.py",
+   "prueba.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `prueba.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "llm.py",
+   "almacen.py",
+   "pagos.py",
+   "flujo.py",
+   "prueba.py",
+   "salida.txt"
+  ]
+ },
+ "hitl-m3-l4": {
+  "titulo": "Robustecer un agente frente a fallos de herramientas",
+  "codigo": [
+   "servicio.py",
+   "fragil.py",
+   "robusto.py",
+   "prueba.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `prueba.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "servicio.py",
+   "fragil.py",
+   "robusto.py",
+   "prueba.py",
+   "salida.txt"
+  ]
+ },
+ "hitl-m4-l4": {
+  "titulo": "Flujo completo con recuperación y escalado",
+  "codigo": [
+   "servicios.py",
+   "estado.py",
+   "flujo.py",
+   "prueba.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `prueba.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "panel.txt",
+    "k": "txt",
+    "desc": "el panel con las métricas de tu flujo",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "servicios.py",
+   "estado.py",
+   "flujo.py",
+   "prueba.py",
+   "salida.txt",
+   "panel.txt"
+  ]
+ },
+ "eva-m1-l3": {
+  "titulo": "Análisis de errores sobre trazas de un agente",
+  "codigo": [
+   "trazas.py",
+   "leer.py",
+   "resumen.py"
+  ],
+  "datos": [
+   {
+    "n": "etiquetas.csv",
+    "k": "csv",
+    "desc": "una fila por traza, con las columnas `id`, `correcta`, `paso`, `nota`, `categoria` y `dano`",
+    "lo": 1,
+    "hi": null,
+    "cols": [
+     "id",
+     "correcta",
+     "paso",
+     "nota",
+     "categoria",
+     "dano"
+    ],
+    "uniq": "id",
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "trazas.py",
+   "leer.py",
+   "resumen.py",
+   "etiquetas.csv"
+  ]
+ },
+ "eva-m2-l4": {
+  "titulo": "Construir un conjunto de evaluación versionado",
+  "codigo": [
+   "caso.py",
+   "sinteticos.py",
+   "manuales.py",
+   "construir.py"
+  ],
+  "datos": [
+   {
+    "n": "casos.jsonl",
+    "k": "jsonl",
+    "desc": "tu conjunto de casos, uno por línea",
+    "lo": 1,
+    "hi": null,
+    "cols": [
+     "id",
+     "grupo",
+     "origen",
+     "situacion",
+     "entrada",
+     "esperado",
+     "motivo"
+    ],
+    "uniq": "id",
+    "vals": {
+     "origen": [
+      "traza",
+      "sintetico",
+      "adversarial"
+     ]
+    }
+   },
+   {
+    "n": "manifiesto.json",
+    "k": "json",
+    "desc": "el manifiesto que escribe `construir.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "caso.py",
+   "sinteticos.py",
+   "manuales.py",
+   "construir.py",
+   "casos.jsonl",
+   "manifiesto.json"
+  ]
+ },
+ "eva-m3-l3": {
+  "titulo": "Implementar evaluadores deterministas en código",
+  "codigo": [
+   "mundo.py",
+   "agente.py",
+   "evaluadores.py",
+   "test_evaluadores.py",
+   "correr.py"
+  ],
+  "datos": [
+   {
+    "n": "corridas.jsonl",
+    "k": "jsonl",
+    "desc": "las corridas que guarda `correr.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [
+     "caso",
+     "situacion",
+     "repeticion"
+    ],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "mundo.py",
+   "agente.py",
+   "evaluadores.py",
+   "test_evaluadores.py",
+   "correr.py",
+   "corridas.jsonl"
+  ]
+ },
+ "eva-m4-l3": {
+  "titulo": "Construir y calibrar un juez de trayectorias",
+  "codigo": [
+   "preparar.py",
+   "etiquetar.py",
+   "juez.py",
+   "concordancia.py"
+  ],
+  "datos": [
+   {
+    "n": "etiquetas.jsonl",
+    "k": "jsonl",
+    "desc": "tus etiquetas, una por línea, con `id`, `fiel` y `nota`",
+    "lo": 1,
+    "hi": null,
+    "cols": [
+     "id",
+     "fiel",
+     "nota"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `concordancia.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "preparar.py",
+   "etiquetar.py",
+   "juez.py",
+   "concordancia.py",
+   "etiquetas.jsonl",
+   "salida.txt"
+  ]
+ },
+ "eva-m5-l3": {
+  "titulo": "Pipeline de evaluación automatizado",
+  "codigo": [
+   "comparar.py",
+   "test_comparar.py"
+  ],
+  "datos": [
+   {
+    "n": "linea_base.json",
+    "k": "json",
+    "desc": "la línea base con la que comparas",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "../.github/workflows/evaluacion.yml",
+    "k": "txt",
+    "desc": "el flujo de GitHub Actions, en la raíz del repositorio",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "comparar.py",
+   "test_comparar.py",
+   "linea_base.json"
+  ]
+ },
+ "costo-m1-l3": {
+  "titulo": "Descubre qué parte del contexto gasta más",
+  "codigo": [
+   "contar.py",
+   "uso.py",
+   "medir.py"
+  ],
+  "datos": [
+   {
+    "n": "uso.csv",
+    "k": "csv",
+    "desc": "las llamadas que registra `uso.py`, diez o más",
+    "lo": 10,
+    "hi": null,
+    "cols": [
+     "tarea",
+     "version",
+     "modelo",
+     "entrada",
+     "salida",
+     "segundos",
+     "usd"
+    ],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "contar.py",
+   "uso.py",
+   "medir.py",
+   "uso.csv"
+  ]
+ },
+ "costo-m2-l4": {
+  "titulo": "Ordena un contexto desordenado y mide el efecto",
+  "codigo": [
+   "contexto.py",
+   "casos.py",
+   "comparar.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `comparar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "contexto.py",
+   "casos.py",
+   "comparar.py",
+   "salida.txt"
+  ]
+ },
+ "costo-m3-l4": {
+  "titulo": "Compara tres modelos con tus propios casos",
+  "codigo": [
+   "modelos.py",
+   "casos.py",
+   "comparar.py"
+  ],
+  "datos": [
+   {
+    "n": "resultados.csv",
+    "k": "csv",
+    "desc": "los resultados que guarda `comparar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "modelos.py",
+   "casos.py",
+   "comparar.py",
+   "resultados.csv"
+  ]
+ },
+ "costo-m4-l3": {
+  "titulo": "Arma una cascada y decide si vale la pena",
+  "codigo": [
+   "pedidos.py",
+   "cascada.py",
+   "evaluar.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `evaluar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "recomendacion.md",
+  "padres": [],
+  "primero": [
+   "pedidos.py",
+   "cascada.py",
+   "evaluar.py",
+   "salida.txt"
+  ]
+ },
+ "emb-m1-l3": {
+  "titulo": "Explora qué considera parecido tu modelo",
+  "codigo": [
+   "vectores.py",
+   "explorar.py"
+  ],
+  "datos": [
+   {
+    "n": "pares.csv",
+    "k": "csv",
+    "desc": "los doce pares, con tu predicción (`alto`, `medio` o `bajo`)",
+    "lo": 12,
+    "hi": 12,
+    "cols": [
+     "tipo",
+     "a",
+     "b",
+     "prediccion"
+    ],
+    "uniq": null,
+    "vals": {
+     "prediccion": [
+      "alto",
+      "medio",
+      "bajo"
+     ]
+    }
+   },
+   {
+    "n": "pares_medidos.csv",
+    "k": "csv",
+    "desc": "los mismos pares con la similitud medida; lo escribe `explorar.py`",
+    "lo": 12,
+    "hi": 12,
+    "cols": [
+     "tipo",
+     "a",
+     "b",
+     "prediccion",
+     "similitud"
+    ],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "vectores.py",
+   "explorar.py",
+   "pares_medidos.csv"
+  ]
+ },
+ "emb-m2-l4": {
+  "titulo": "Construye un buscador de preguntas frecuentes",
+  "codigo": [
+   "indice.py",
+   "buscar.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de tus diez consultas",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "indice.py",
+   "buscar.py",
+   "salida.txt"
+  ]
+ },
+ "emb-m3-l3": {
+  "titulo": "Mide tu buscador contra una búsqueda por palabras",
+  "codigo": [
+   "medir.py",
+   "por_palabras.py",
+   "comparar.py"
+  ],
+  "datos": [
+   {
+    "n": "consultas.csv",
+    "k": "csv",
+    "desc": "30 consultas, con `consulta`, `esperados`, `tipo` y `grupo`",
+    "lo": 30,
+    "hi": 30,
+    "cols": [
+     "consulta",
+     "esperados",
+     "tipo",
+     "grupo"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "antes.txt",
+    "k": "txt",
+    "desc": "la medición antes de tu cambio",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "despues.txt",
+    "k": "txt",
+    "desc": "la medición después de tu cambio",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "medir.py",
+   "por_palabras.py",
+   "comparar.py",
+   "antes.txt",
+   "despues.txt"
+  ]
+ },
+ "emb-m4-l4": {
+  "titulo": "Detecta tickets repetidos y etiqueta por ejemplos",
+  "codigo": [
+   "etiquetar_por_vecinos.py",
+   "procesar.py"
+  ],
+  "datos": [
+   {
+    "n": "ejemplos.csv",
+    "k": "csv",
+    "desc": "24 ejemplos, con `texto` y `etiqueta`",
+    "lo": 24,
+    "hi": 24,
+    "cols": [
+     "texto",
+     "etiqueta"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "tickets.csv",
+    "k": "csv",
+    "desc": "20 tickets o más, con `id`, `hora`, `texto` y `correcta`",
+    "lo": 20,
+    "hi": null,
+    "cols": [
+     "id",
+     "hora",
+     "texto",
+     "correcta"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "resultado.csv",
+    "k": "csv",
+    "desc": "el resultado que escribe `procesar.py`",
+    "lo": 20,
+    "hi": null,
+    "cols": [
+     "id",
+     "texto",
+     "correcta"
+    ],
+    "uniq": "id",
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "etiquetar_por_vecinos.py",
+   "procesar.py",
+   "resultado.csv"
+  ]
+ },
+ "rag-m1-l3": {
+  "titulo": "La misma pregunta con documento y sin documento",
+  "codigo": [
+   "sin_fuentes.py"
+  ],
+  "datos": [
+   {
+    "n": "respuestas.md",
+    "k": "tabla",
+    "desc": "una tabla con las 12 respuestas y las columnas pregunta, versión, respuesta, calificación y comentario",
+    "lo": 12,
+    "hi": 12,
+    "cols": [
+     "pregunta",
+     "version",
+     "respuesta",
+     "calificacion",
+     "comentario"
+    ],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "sin_fuentes.py",
+   "respuestas.md"
+  ]
+ },
+ "rag-m2-l3": {
+  "titulo": "Convierte cuatro políticas en fragmentos con ubicación",
+  "codigo": [
+   "vectores.py",
+   "fragmentar.py",
+   "recuperar.py"
+  ],
+  "datos": [
+   {
+    "n": "documentos/*.md",
+    "k": "glob",
+    "desc": "los documentos que vas a fragmentar, incluida la política del laboratorio anterior, guardada como `devoluciones-v3.md`",
+    "lo": 4,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "fragmentos.json",
+    "k": "json",
+    "desc": "los fragmentos que escribe `fragmentar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "vectores.py",
+   "fragmentar.py",
+   "recuperar.py",
+   "fragmentos.json"
+  ]
+ },
+ "rag-m3-l4": {
+  "titulo": "Tu RAG de punta a punta",
+  "codigo": [
+   "verificar.py",
+   "citas_falsas.py",
+   "rag.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "las respuestas de `rag.py` a las siete preguntas",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [
+   "Por cada pregunta:"
+  ],
+  "primero": [
+   "verificar.py",
+   "citas_falsas.py",
+   "rag.py",
+   "salida.txt"
+  ]
+ },
+ "rag-m4-l4": {
+  "titulo": "Prueba, corrige y documenta tu RAG",
+  "codigo": [
+   "probar.py"
+  ],
+  "datos": [
+   {
+    "n": "casos.csv",
+    "k": "csv",
+    "desc": "15 casos, con `id`, `pregunta`, `estado`, `fuentes` y `dato`",
+    "lo": 15,
+    "hi": 15,
+    "cols": [
+     "id",
+     "pregunta",
+     "estado",
+     "fuentes",
+     "dato"
+    ],
+    "uniq": "id",
+    "vals": {
+     "estado": [
+      "respondida",
+      "parcial",
+      "sin_informacion",
+      "revisar"
+     ]
+    }
+   },
+   {
+    "n": "corrida-antes.jsonl",
+    "k": "jsonl",
+    "desc": "la corrida antes de tu cambio",
+    "lo": 1,
+    "hi": null,
+    "cols": [
+     "id",
+     "estado"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "corrida-despues.jsonl",
+    "k": "jsonl",
+    "desc": "la corrida después de tu cambio",
+    "lo": 1,
+    "hi": null,
+    "cols": [
+     "id",
+     "estado"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "comparacion.txt",
+    "k": "txt",
+    "desc": "la tabla que compara las dos corridas",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "ficha.md",
+  "padres": [],
+  "primero": [
+   "probar.py",
+   "corrida-antes.jsonl",
+   "corrida-despues.jsonl",
+   "comparacion.txt"
+  ]
+ },
+ "crit-m1-l3": {
+  "titulo": "Leer doce respuestas y anotar lo que falla",
+  "codigo": [],
+  "datos": [
+   {
+    "n": "anotaciones.csv",
+    "k": "csv",
+    "desc": "tus anotaciones, con `id`, `observacion`, `tipo` y `gravedad`",
+    "lo": 12,
+    "hi": null,
+    "cols": [
+     "id",
+     "observacion",
+     "tipo",
+     "gravedad"
+    ],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "anotaciones.csv"
+  ]
+ },
+ "crit-m2-l4": {
+  "titulo": "Escribir la hoja de criterios y tres reglas",
+  "codigo": [
+   "reglas.py"
+  ],
+  "datos": [
+   {
+    "n": "criterios.md",
+    "k": "txt",
+    "desc": "tus siete criterios, con el formato de la lección",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "avisos.csv",
+    "k": "csv",
+    "desc": "los avisos que escribe `reglas.py`",
+    "lo": 0,
+    "hi": null,
+    "cols": [
+     "id",
+     "aviso"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "trampas.csv",
+    "k": "csv",
+    "desc": "tres respuestas escritas por ti para engañar a tus reglas",
+    "lo": 3,
+    "hi": 3,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "reglas.py",
+   "criterios.md",
+   "avisos.csv",
+   "trampas.csv"
+  ]
+ },
+ "crit-m3-l4": {
+  "titulo": "Calificar en pareja y corregir la rúbrica",
+  "codigo": [
+   "acuerdo.py"
+  ],
+  "datos": [
+   {
+    "n": "rubrica.md",
+    "k": "txt",
+    "desc": "tu rúbrica, ya corregida",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "ronda1_a.csv",
+    "k": "csv",
+    "desc": "la calificación de la persona A en la ronda 1: doce respuestas, con `si`, `no` o `na` en cada criterio",
+    "lo": 12,
+    "hi": 12,
+    "cols": [
+     "id",
+     "datos",
+     "condicion",
+     "promesa",
+     "privacidad",
+     "contesta",
+     "trato",
+     "forma"
+    ],
+    "uniq": "id",
+    "vals": {
+     "datos": [
+      "si",
+      "no",
+      "na"
+     ],
+     "condicion": [
+      "si",
+      "no",
+      "na"
+     ],
+     "promesa": [
+      "si",
+      "no",
+      "na"
+     ],
+     "privacidad": [
+      "si",
+      "no",
+      "na"
+     ],
+     "contesta": [
+      "si",
+      "no",
+      "na"
+     ],
+     "trato": [
+      "si",
+      "no",
+      "na"
+     ],
+     "forma": [
+      "si",
+      "no",
+      "na"
+     ]
+    }
+   },
+   {
+    "n": "ronda1_b.csv",
+    "k": "csv",
+    "desc": "la calificación de la persona B en la ronda 1: doce respuestas, con `si`, `no` o `na` en cada criterio",
+    "lo": 12,
+    "hi": 12,
+    "cols": [
+     "id",
+     "datos",
+     "condicion",
+     "promesa",
+     "privacidad",
+     "contesta",
+     "trato",
+     "forma"
+    ],
+    "uniq": "id",
+    "vals": {
+     "datos": [
+      "si",
+      "no",
+      "na"
+     ],
+     "condicion": [
+      "si",
+      "no",
+      "na"
+     ],
+     "promesa": [
+      "si",
+      "no",
+      "na"
+     ],
+     "privacidad": [
+      "si",
+      "no",
+      "na"
+     ],
+     "contesta": [
+      "si",
+      "no",
+      "na"
+     ],
+     "trato": [
+      "si",
+      "no",
+      "na"
+     ],
+     "forma": [
+      "si",
+      "no",
+      "na"
+     ]
+    }
+   },
+   {
+    "n": "ronda2_a.csv",
+    "k": "csv",
+    "desc": "la calificación de la persona A en la ronda 2: ocho respuestas, con `si`, `no` o `na` en cada criterio",
+    "lo": 8,
+    "hi": 8,
+    "cols": [
+     "id",
+     "datos",
+     "condicion",
+     "promesa",
+     "privacidad",
+     "contesta",
+     "trato",
+     "forma"
+    ],
+    "uniq": "id",
+    "vals": {
+     "datos": [
+      "si",
+      "no",
+      "na"
+     ],
+     "condicion": [
+      "si",
+      "no",
+      "na"
+     ],
+     "promesa": [
+      "si",
+      "no",
+      "na"
+     ],
+     "privacidad": [
+      "si",
+      "no",
+      "na"
+     ],
+     "contesta": [
+      "si",
+      "no",
+      "na"
+     ],
+     "trato": [
+      "si",
+      "no",
+      "na"
+     ],
+     "forma": [
+      "si",
+      "no",
+      "na"
+     ]
+    }
+   },
+   {
+    "n": "ronda2_b.csv",
+    "k": "csv",
+    "desc": "la calificación de la persona B en la ronda 2: ocho respuestas, con `si`, `no` o `na` en cada criterio",
+    "lo": 8,
+    "hi": 8,
+    "cols": [
+     "id",
+     "datos",
+     "condicion",
+     "promesa",
+     "privacidad",
+     "contesta",
+     "trato",
+     "forma"
+    ],
+    "uniq": "id",
+    "vals": {
+     "datos": [
+      "si",
+      "no",
+      "na"
+     ],
+     "condicion": [
+      "si",
+      "no",
+      "na"
+     ],
+     "promesa": [
+      "si",
+      "no",
+      "na"
+     ],
+     "privacidad": [
+      "si",
+      "no",
+      "na"
+     ],
+     "contesta": [
+      "si",
+      "no",
+      "na"
+     ],
+     "trato": [
+      "si",
+      "no",
+      "na"
+     ],
+     "forma": [
+      "si",
+      "no",
+      "na"
+     ]
+    }
+   },
+   {
+    "n": "desacuerdos.csv",
+    "k": "csv",
+    "desc": "cada desacuerdo, con `id`, `criterio`, `a`, `b`, `causa` y `decision`",
+    "lo": 0,
+    "hi": null,
+    "cols": [
+     "id",
+     "criterio",
+     "a",
+     "b",
+     "causa",
+     "decision"
+    ],
+    "uniq": null,
+    "vals": {
+     "causa": [
+      "descuido",
+      "ambigua",
+      "no_previsto",
+      "falta_informacion",
+      "de_fondo"
+     ]
+    }
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "acuerdo.py",
+   "rubrica.md",
+   "ronda1_a.csv",
+   "ronda1_b.csv",
+   "ronda2_a.csv",
+   "ronda2_b.csv",
+   "desacuerdos.csv"
+  ]
+ },
+ "crit-m4-l3": {
+  "titulo": "Decidir entre dos versiones",
+  "codigo": [
+   "generar.py",
+   "mezclar.py",
+   "comparar.py"
+  ],
+  "datos": [
+   {
+    "n": "umbrales.csv",
+    "k": "csv",
+    "desc": "tus umbrales, con `criterio` y `maximo_fallas`",
+    "lo": 7,
+    "hi": 7,
+    "cols": [
+     "criterio",
+     "maximo_fallas"
+    ],
+    "uniq": "criterio",
+    "vals": {}
+   },
+   {
+    "n": "para_calificar.csv",
+    "k": "csv",
+    "desc": "las 20 respuestas mezcladas, con tu calificación en los siete criterios",
+    "lo": 20,
+    "hi": 20,
+    "cols": [
+     "codigo",
+     "respuesta",
+     "datos",
+     "condicion",
+     "promesa",
+     "privacidad",
+     "contesta",
+     "trato",
+     "forma"
+    ],
+    "uniq": "codigo",
+    "vals": {
+     "datos": [
+      "si",
+      "no",
+      "na"
+     ],
+     "condicion": [
+      "si",
+      "no",
+      "na"
+     ],
+     "promesa": [
+      "si",
+      "no",
+      "na"
+     ],
+     "privacidad": [
+      "si",
+      "no",
+      "na"
+     ],
+     "contesta": [
+      "si",
+      "no",
+      "na"
+     ],
+     "trato": [
+      "si",
+      "no",
+      "na"
+     ],
+     "forma": [
+      "si",
+      "no",
+      "na"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `comparar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "recomendacion.md",
+  "padres": [],
+  "primero": [
+   "generar.py",
+   "mezclar.py",
+   "comparar.py",
+   "para_calificar.csv",
+   "salida.txt"
+  ]
+ },
+ "conj-m1-l4": {
+  "titulo": "Reunir 24 casos con un mapa de cobertura",
+  "codigo": [
+   "cobertura.py"
+  ],
+  "datos": [
+   {
+    "n": "casos.csv",
+    "k": "csv",
+    "desc": "24 casos, con `id`, `grupo`, `situacion`, `dificultad` (`normal` o `dificil`), `origen` (`real`, `experto` o `escrito`), `pedido` y `mensaje`",
+    "lo": 24,
+    "hi": 24,
+    "cols": [
+     "id",
+     "grupo",
+     "situacion",
+     "dificultad",
+     "origen",
+     "pedido",
+     "mensaje"
+    ],
+    "uniq": "id",
+    "vals": {
+     "dificultad": [
+      "normal",
+      "dificil"
+     ],
+     "origen": [
+      "real",
+      "experto",
+      "escrito"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `cobertura.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [
+   "Un caso escrito que tuve que rehacer porque sonaba a política:"
+  ],
+  "primero": [
+   "cobertura.py",
+   "casos.csv",
+   "salida.txt"
+  ]
+ },
+ "conj-m2-l3": {
+  "titulo": "Completar, validar y separar el conjunto",
+  "codigo": [
+   "validar.py",
+   "separar.py"
+  ],
+  "datos": [
+   {
+    "n": "casos.csv",
+    "k": "csv",
+    "desc": "tus 24 casos, ahora también con `debe`, `no_debe` y `accion`",
+    "lo": 24,
+    "hi": 24,
+    "cols": [
+     "id",
+     "grupo",
+     "situacion",
+     "dificultad",
+     "origen",
+     "pedido",
+     "mensaje",
+     "debe",
+     "no_debe",
+     "accion"
+    ],
+    "uniq": "id",
+    "vals": {
+     "dificultad": [
+      "normal",
+      "dificil"
+     ],
+     "origen": [
+      "real",
+      "experto",
+      "escrito"
+     ]
+    }
+   },
+   {
+    "n": "desarrollo.csv",
+    "k": "csv",
+    "desc": "los 17 casos de desarrollo; lo escribe `separar.py`",
+    "lo": 17,
+    "hi": 17,
+    "cols": [
+     "id",
+     "grupo",
+     "situacion",
+     "dificultad",
+     "origen",
+     "pedido",
+     "mensaje",
+     "debe",
+     "no_debe",
+     "accion"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "reserva.csv",
+    "k": "csv",
+    "desc": "los 7 casos de reserva; lo escribe `separar.py`",
+    "lo": 7,
+    "hi": 7,
+    "cols": [
+     "id",
+     "grupo",
+     "situacion",
+     "dificultad",
+     "origen",
+     "pedido",
+     "mensaje",
+     "debe",
+     "no_debe",
+     "accion"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "CAMBIOS.txt",
+    "k": "txt",
+    "desc": "el registro de cambios de tu conjunto",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "validar.py",
+   "separar.py",
+   "casos.csv",
+   "desarrollo.csv",
+   "reserva.csv",
+   "CAMBIOS.txt"
+  ]
+ },
+ "conj-m3-l4": {
+  "titulo": "Analizar dieciséis registros",
+  "codigo": [
+   "contar.py"
+  ],
+  "datos": [
+   {
+    "n": "notas.csv",
+    "k": "csv",
+    "desc": "una fila por registro, con `id`, `correcta`, `nota`, `categoria` y `gravedad`",
+    "lo": 16,
+    "hi": 16,
+    "cols": [
+     "id",
+     "correcta",
+     "nota",
+     "categoria",
+     "gravedad"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "categorias.csv",
+    "k": "csv",
+    "desc": "tus categorías, con `categoria`, `definicion` y `ejemplo`",
+    "lo": 1,
+    "hi": null,
+    "cols": [
+     "categoria",
+     "definicion",
+     "ejemplo"
+    ],
+    "uniq": "categoria",
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `contar.py`, con la tabla de conteo",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [
+   "Una nota que tuve que reescribir porque describía una causa:"
+  ],
+  "primero": [
+   "contar.py",
+   "notas.csv",
+   "categorias.csv",
+   "salida.txt"
+  ]
+ },
+ "conj-m4-l3": {
+  "titulo": "Corregir una causa y comprobarla",
+  "codigo": [
+   "asistente.py",
+   "generar.py",
+   "revisar_datos.py",
+   "resumen.py"
+  ],
+  "datos": [
+   {
+    "n": "antes-desarrollo.csv",
+    "k": "csv",
+    "desc": "las respuestas a desarrollo antes de tu cambio, ya calificadas",
+    "lo": 17,
+    "hi": 17,
+    "cols": [
+     "id",
+     "situacion",
+     "mensaje",
+     "respuesta",
+     "correcta",
+     "nota"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "despues-desarrollo.csv",
+    "k": "csv",
+    "desc": "las respuestas a desarrollo después de tu cambio, ya calificadas",
+    "lo": 17,
+    "hi": 17,
+    "cols": [
+     "id",
+     "situacion",
+     "mensaje",
+     "respuesta",
+     "correcta",
+     "nota"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "despues-reserva.csv",
+    "k": "csv",
+    "desc": "las respuestas a la reserva con la versión final, ya calificadas",
+    "lo": 7,
+    "hi": 7,
+    "cols": [
+     "id",
+     "situacion",
+     "mensaje",
+     "respuesta",
+     "correcta",
+     "nota"
+    ],
+    "uniq": "id",
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "asistente.py",
+   "generar.py",
+   "revisar_datos.py",
+   "resumen.py",
+   "antes-desarrollo.csv",
+   "despues-desarrollo.csv",
+   "despues-reserva.csv"
+  ]
+ },
+ "metr-m1-l4": {
+  "titulo": "Estimar las fallas de una semana",
+  "codigo": [
+   "crear_semana.py",
+   "margen.py",
+   "muestra.py",
+   "calcular.py",
+   "comprobar.py"
+  ],
+  "datos": [
+   {
+    "n": "muestra.csv",
+    "k": "csv",
+    "desc": "las 50 respuestas de tu muestra, con `falla` en `si` o `no`",
+    "lo": 50,
+    "hi": 50,
+    "cols": [
+     "id",
+     "situacion",
+     "mensaje",
+     "respuesta",
+     "falla"
+    ],
+    "uniq": "id",
+    "vals": {
+     "falla": [
+      "si",
+      "no"
+     ]
+    }
+   },
+   {
+    "n": "salida-calcular.txt",
+    "k": "txt",
+    "desc": "la salida de `calcular.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida-comprobar.txt",
+    "k": "txt",
+    "desc": "la salida de `comprobar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "crear_semana.py",
+   "margen.py",
+   "muestra.py",
+   "calcular.py",
+   "comprobar.py",
+   "muestra.csv",
+   "salida-calcular.txt",
+   "salida-comprobar.txt"
+  ]
+ },
+ "metr-m2-l4": {
+  "titulo": "Escoger entre dos detectores de urgencias",
+  "codigo": [
+   "matriz.py"
+  ],
+  "datos": [
+   {
+    "n": "mensajes.csv",
+    "k": "csv",
+    "desc": "los 40 mensajes, ahora también con tu columna `version_c`",
+    "lo": 40,
+    "hi": 40,
+    "cols": [
+     "id",
+     "mensaje",
+     "real",
+     "version_a",
+     "version_b",
+     "version_c"
+    ],
+    "uniq": "id",
+    "vals": {
+     "real": [
+      "si",
+      "no"
+     ],
+     "version_a": [
+      "si",
+      "no"
+     ],
+     "version_b": [
+      "si",
+      "no"
+     ],
+     "version_c": [
+      "si",
+      "no"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `matriz.py` con las tres versiones",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "matriz.py",
+   "salida.txt"
+  ]
+ },
+ "metr-m3-l4": {
+  "titulo": "Diseñar una cola de revisión",
+  "codigo": [
+   "crear_semana.py",
+   "reglas.py",
+   "cola.py"
+  ],
+  "datos": [
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `cola.py` en las dos semanas",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "crear_semana.py",
+   "reglas.py",
+   "cola.py",
+   "salida.txt"
+  ]
+ },
+ "metr-m4-l2": {
+  "titulo": "Corregir y presentar un reporte semanal",
+  "codigo": [
+   "crear_registro.py",
+   "margen.py",
+   "reporte.py"
+  ],
+  "datos": [
+   {
+    "n": "errores.md",
+    "k": "txt",
+    "desc": "los errores que encontraste en el reporte original",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `reporte.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "reporte.md",
+  "padres": [],
+  "primero": [
+   "crear_registro.py",
+   "margen.py",
+   "reporte.py",
+   "errores.md",
+   "salida.txt"
+  ]
+ }
+}

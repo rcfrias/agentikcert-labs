@@ -1,0 +1,22 @@
+[
+  {"id":1,"ticket":"Me cobraron dos veces la suscripción de este mes.","esperada":"facturacion"},
+  {"id":2,"ticket":"No puedo entrar, dice que mi contraseña es incorrecta pero la acabo de cambiar.","esperada":"acceso_cuenta"},
+  {"id":3,"ticket":"La app se cierra sola cuando intento exportar a PDF.","esperada":"error_tecnico"},
+  {"id":4,"ticket":"Estaría genial poder programar los informes para que lleguen cada lunes.","esperada":"solicitud_funcionalidad"},
+  {"id":5,"ticket":"Quiero darme de baja, ya no uso el servicio.","esperada":"cancelacion"},
+  {"id":6,"ticket":"Hola, ¿qué tal?","esperada":"otro"},
+  {"id":7,"ticket":"Me cobraron después de cancelar. Quiero el reembolso.","esperada":"facturacion"},
+  {"id":8,"ticket":"No me llega el correo para verificar mi cuenta.","esperada":"acceso_cuenta"},
+  {"id":9,"ticket":"El panel tarda más de un minuto en cargar desde ayer.","esperada":"error_tecnico"},
+  {"id":10,"ticket":"Si no arreglan el error de exportación me voy a dar de baja.","esperada":"error_tecnico"},
+  {"id":11,"ticket":"¿Pueden añadir modo oscuro?","esperada":"solicitud_funcionalidad"},
+  {"id":12,"ticket":"Necesito la factura con los datos fiscales de mi empresa.","esperada":"facturacion"},
+  {"id":13,"ticket":"Activé la verificación en dos pasos y perdí el celular.","esperada":"acceso_cuenta"},
+  {"id":14,"ticket":"Cancelen mi plan y devuélvanme el último pago.","esperada":"cancelacion"},
+  {"id":15,"ticket":"Los gráficos muestran datos de otra cuenta, no la mía.","esperada":"error_tecnico"},
+  {"id":16,"ticket":"¿Tienen descuento para ONG?","esperada":"facturacion"},
+  {"id":17,"ticket":"asdfgh","esperada":"otro"},
+  {"id":18,"ticket":"No encuentro dónde se cambia el idioma, ¿existe esa opción?","esperada":"otro"},
+  {"id":19,"ticket":"Mi tarjeta fue rechazada y ahora no puedo entrar a mi cuenta.","esperada":"facturacion"},
+  {"id":20,"ticket":"Sería útil una integración con mi CRM; ahora mismo la sincronización falla.","esperada":"error_tecnico"}
+]

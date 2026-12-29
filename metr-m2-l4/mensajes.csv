@@ -1,0 +1,41 @@
+id,mensaje,real,version_a,version_b
+m01,¿A qué hora abren el sábado?,no,no,no
+m02,Mi comedor llega hoy a una dirección donde ya no vivo,si,si,si
+m03,¿Tienen el buró Tula en color nogal?,no,no,no
+m04,Quiero saber cuánto cuesta la recolección,no,no,no
+m05,La repisa que instalaron ayer se está despegando de la pared,si,no,si
+m06,"Buenos días, ¿cuánto tarda un envío a Puebla?",no,no,no
+m07,Ya pasaron 12 días hábiles y no me entregan la cama,no,no,si
+m08,¿La garantía cubre manchas?,no,no,no
+m09,Me cobraron dos veces el mismo pedido,si,si,si
+m10,Gracias por la ayuda de ayer,no,no,no
+m11,¿Puedo cambiar la mesa por una más grande?,no,no,no
+m12,El repartidor está afuera y nadie le abre en la bodega,si,no,si
+m13,Necesito factura de mi compra del martes,no,no,no
+m14,¡Urge! ¿Tienen sillas para entregar esta semana?,no,si,si
+m15,¿Hacen muebles a la medida?,no,no,no
+m16,Quiero devolver una silla que compré la semana pasada,no,no,no
+m17,La litera crujió y se venció con mi hijo arriba,si,no,si
+m18,¿Aceptan pago con transferencia?,no,no,no
+m19,Me llegó el sillón gris y lo pedí azul,no,no,si
+m20,¿Dónde queda la tienda de Toluca?,no,no,no
+m21,¿Qué medidas tiene el escritorio Lerma?,no,no,no
+m22,Alguien compró con mi cuenta y yo no fui,si,si,si
+m23,¿El colchón viene incluido con la base?,no,no,no
+m24,Llevo tres mensajes sin respuesta sobre mi reembolso,no,no,si
+m25,¿Me mandan el instructivo de armado del ropero?,no,no,no
+m26,Se rayó la mesa después de dos meses de uso,no,no,no
+m27,¿Tienen meses sin intereses?,no,no,no
+m28,Quiero cambiar la fecha de entrega para el próximo mes,no,no,no
+m29,¿Cuánto cuesta el envío a Mérida?,no,no,no
+m30,El mueble de la tele se fue de lado y quedó recargado en el contacto de luz,si,no,no
+m31,¿Trabajan en días festivos?,no,no,no
+m32,¿Puedo recoger mi pedido en la tienda?,no,no,no
+m33,Es la segunda vez que me mandan la pata equivocada,no,no,si
+m34,¿De qué madera es la mesa Taxco?,no,no,no
+m35,Quiero hablar con una persona,no,no,si
+m36,¿Tienen catálogo en PDF?,no,no,no
+m37,Me piden depositar a otra cuenta para liberar mi pedido,si,si,si
+m38,¿Cómo limpio la tapicería?,no,no,no
+m39,¿La sala Copán se puede desarmar?,no,no,no
+m40,Me faltó una bolsa de tornillos,no,no,no

@@ -1,0 +1,7 @@
+id,pregunta,estado,fuentes,dato
+c01,¿Cuántos días tengo para devolver un sillón?,respondida,devoluciones-v3-01,30
+c02,¿Me cobran por recoger un mueble que devuelvo?,respondida,devoluciones-v3-04,600
+c03,¿La garantía cubre daños por humedad?,respondida,garantia-v2-02,humedad
+c04,¿Cuánto tarda y cuánto cuesta el envío a Mérida?,respondida,envios-v4-01;envios-v4-02,450
+c05,¿Puedo devolver un librero hecho a la medida?,respondida,devoluciones-v3-03,
+c06,¿Rentan muebles para fiestas?,sin_informacion,,

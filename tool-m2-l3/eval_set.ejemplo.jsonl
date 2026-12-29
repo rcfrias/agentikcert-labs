@@ -1,0 +1,4 @@
+{"id": 1, "peticion": "¿En qué estado está el pedido 48213?", "esperada": "PENDIENTE_DEFINIR", "args": {"order_id": "48213"}}
+{"id": 2, "peticion": "Busca los pedidos de ana.ruiz@example.com del último mes", "esperada": "PENDIENTE_DEFINIR"}
+{"id": 3, "peticion": "Devuelve 500 pesos del pedido 48213 por producto dañado", "esperada": "PENDIENTE_DEFINIR"}
+{"id": 4, "peticion": "¿Cuál es nuestra política de devoluciones?", "esperada": null}

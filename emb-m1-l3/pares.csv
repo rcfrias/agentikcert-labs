@@ -1,0 +1,13 @@
+tipo,a,b,prediccion
+sinonimo,El sillón llegó roto,Mi sofá venía dañado,
+sinonimo,¿Hacen facturas?,Necesito un CFDI de mi compra,
+regional,¿Aceptan pagos chiquitos?,¿Tienen meses sin intereses?,
+pregunta-respuesta,¿Cuánto tarda el envío?,Entregamos en 5 a 8 días hábiles,
+negacion,Sí hacemos envíos a Mérida,No hacemos envíos a Mérida,
+negacion,Aceptamos devoluciones,No aceptamos devoluciones,
+numero,Mesa para 4 personas,Mesa para 12 personas,
+codigo,Pedido MDL-1043,Pedido MDL-1034,
+opuesto,Quiero comprar un ropero,Quiero devolver un ropero,
+sin-relacion,¿A qué hora abren?,La madera se limpia con un paño seco,
+sin-relacion,Mi sofá venía dañado,Aceptamos vales de despensa,
+idioma,¿Dónde está mi pedido?,Where is my order?,

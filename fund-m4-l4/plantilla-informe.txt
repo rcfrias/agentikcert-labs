@@ -1,0 +1,14 @@
+1. Resumen ejecutivo (3–5 líneas): veredicto por proceso.
+
+2. Matriz de decisión:
+   Proceso | Costo error | Verificab. | Hechos act. | Cálculo | Sensib. | Valor lenguaje | Veredicto
+
+3. Por cada proceso:
+   - Pruebas realizadas (modelo, temperatura, nº de ejecuciones)
+   - Fallos observados (con un ejemplo literal)
+   - Riesgos: impacto x detectabilidad
+   - Mitigaciones propuestas y riesgo residual
+   - Veredicto justificado (y alcance, si es parcial)
+
+4. Recomendación de modelo y parámetros por proceso
+   (calidad, costo, latencia, privacidad).

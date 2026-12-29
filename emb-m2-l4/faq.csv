@@ -1,0 +1,11 @@
+id,tema,pregunta,respuesta,vigente
+faq-01,Envíos,¿Cuánto tarda la entrega?,Entregamos en 5 a 8 días hábiles en la zona metropolitana y en 10 a 15 en el resto del país.,si
+faq-02,Envíos,¿Cuánto cuesta el envío?,El envío es gratis a partir de 8000 MXN. Debajo de ese monto cuesta 450 MXN.,si
+faq-03,Envíos,¿Suben los muebles al departamento?,Subimos hasta el tercer piso sin elevador. A partir del cuarto se cotiza aparte.,si
+faq-04,Devoluciones,¿Puedo devolver un mueble?,Sí. Tienes 30 días naturales desde la entrega si el mueble está sin uso y con empaque.,si
+faq-05,Garantía,¿Qué cubre la garantía?,Cubre defectos de fabricación durante 12 meses. No cubre golpes ni humedad.,si
+faq-06,Garantía,¿Qué hago si mi mueble llegó dañado?,Envíanos fotos dentro de las 48 horas posteriores a la entrega y programamos el cambio.,si
+faq-07,Pagos,¿Tienen meses sin intereses?,Sí. Ofrecemos 3 y 6 meses sin intereses con tarjetas participantes.,si
+faq-08,Facturación,¿Cómo solicito mi factura?,Captura tu ticket y tus datos fiscales en la sección Facturación dentro del mes de la compra.,si
+faq-09,Tiendas,¿Cuál es el horario?,Abrimos de lunes a sábado de 10 a 20 horas y domingo de 11 a 18.,si
+faq-10,Promociones,¿Hay descuento por el Buen Fin?,Todas las salas tienen 20 % de descuento durante el Buen Fin.,no

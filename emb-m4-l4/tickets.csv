@@ -1,0 +1,9 @@
+id,hora,texto,correcta
+T01,08:05,No hay internet en la colonia Centro desde las 7,falla
+T02,08:12,Se fue el servicio en el Centro como a las siete,falla
+T03,08:40,Me llegó doble cargo en la tarjeta,cobro
+T04,09:02,La visita de la orden 5521 no llegó,falla
+T05,09:10,La visita de la orden 5512 no llegó,falla
+T06,09:30,Me cambio de casa la próxima semana,mudanza
+T07,10:15,Si no me resuelven hoy cancelo el servicio,falla
+T08,11:00,¿Tienen vacantes para técnicos?,ninguna

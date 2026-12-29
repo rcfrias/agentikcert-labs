@@ -1,0 +1,11 @@
+flowchart TD
+    A[Recibir solicitud · DET] --> B[Crear ticket · DET]
+    B --> C[Verificar cliente · DET]
+    C --> D[Extraer nº pedido y datos · LLM]
+    D --> E{¿Escalado por tono? · LLM}
+    E -- Sí --> S[Supervisor · HUM]
+    E -- No --> F{Clasificar categoría · LLM}
+    F -- Envío --> G[Consultar logística · DET]
+    G --> H[Respuesta plantilla · DET]
+    F -- Devolución --> I{¿Dentro de plazo? · DET}
+    F -- Facturación --> J[Finanzas · HUM]

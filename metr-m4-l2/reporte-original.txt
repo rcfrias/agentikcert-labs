@@ -1,0 +1,14 @@
+REPORTE SEMANAL DEL ASISTENTE - SEMANA 2
+
+El asistente está empeorando. La tasa de fallas pasó de 29 % a 35 %,
+un aumento de 21 %.
+
+Las fallas graves también subieron, de 9 a 12.
+
+Con 800 respuestas por semana, calculamos que 277 clientes recibieron
+una respuesta equivocada.
+
+Las nuevas reglas de revisión no sirvieron: la cola encontró más fallas
+que antes.
+
+Recomendación: apagar el asistente y seguir monitoreando.

@@ -1,0 +1,7 @@
+Modelo: 
+Temperatura: 
+Formato de salida: (texto libre / lista cerrada / JSON estructurado)
+Estrategia ante baja consistencia: 
+Estrategia de contexto: (qué se envía, en qué orden, longitud máxima)
+Ubicación de la información crítica en el prompt: 
+Costo estimado por ticket: 

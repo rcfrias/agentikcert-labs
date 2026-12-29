@@ -1,0 +1,12 @@
+Facturas:
+F-101 | Proveedor A | Subtotal $24,800.00 | IVA 16 % | Total $28,768.00
+F-102 | Proveedor B | Subtotal $17,210.00 | IVA 16 % | Total $19,963.60
+F-103 | Proveedor C | Subtotal $46,315.00 | IVA 16 % | Total $54,725.40
+F-104 | Proveedor A | Subtotal $1,998.00  | IVA 16 % | Total $2,317.68
+
+Movimientos bancarios:
+03/05 | Transferencia Proveedor A | -$28,768.00
+07/05 | Transferencia Proveedor B | -$19,936.60
+09/05 | Transferencia Proveedor C | -$54,725.40
+12/05 | Transferencia Proveedor A | -$2,317.68
+12/05 | Transferencia Proveedor A | -$2,317.68
