@@ -4,6 +4,7 @@ Curso: Evaluación de agentes. Los pasos completos están en la lección, en Age
 
 ## Qué trae esta carpeta
 
+- `llm.py`: el archivo de apoyo que llama a tu modelo. Ya está listo; no lo cambies.
 - `nota.md`: la plantilla de tu nota, con los apartados de la lección.
 
 El código está en la lección: cópialo en archivos con los nombres de abajo.
@@ -22,7 +23,6 @@ Guarda todo en esta carpeta, con estos nombres:
 
 ## Ten en cuenta
 
-- Copia `llm.py` desde `ctx-m1-l3`.
 - Copia `corridas.jsonl` desde `eva-m3-l3`.
 
 ## Cómo se revisa

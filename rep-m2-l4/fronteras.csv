@@ -1,0 +1,11 @@
+id,mensaje,esperado
+f01,Me llegó hace 0 días y ya lo quiero devolver.,
+f02,Me llegó hace 1 días y no me gustó.,
+f03,Me llegó hace 29 días. ¿Lo puedo devolver?,
+f04,Me llegó hace 30 días. ¿Lo puedo devolver?,
+f05,Me llegó hace 31 días. ¿Lo puedo devolver?,
+f06,Me llegó hace 4 semanas. ¿Lo puedo devolver?,
+f07,Me llegó hace 5 semanas. ¿Lo puedo devolver?,
+f08,Lo compré hace 10 días. ¿Lo puedo devolver?,
+f09,Me llegó hace poco. ¿Lo puedo devolver?,
+f10,Lo compré hace 40 días pero me llegó hace 12 días.,

@@ -2229,5 +2229,706 @@
    "errores.md",
    "salida.txt"
   ]
+ },
+ "rep-m1-l3": {
+  "titulo": "Una muestra de 60 entre 2,000 conversaciones",
+  "codigo": [
+   "crear_bitacora.py",
+   "muestrear.py",
+   "estimar.py",
+   "comprobar.py"
+  ],
+  "datos": [
+   {
+    "n": "muestra.csv",
+    "k": "csv",
+    "desc": "las 60 conversaciones, con `falla` en `si` o `no`; la crea `muestrear.py` y tú la etiquetas",
+    "lo": 60,
+    "hi": 60,
+    "cols": [
+     "id",
+     "situacion",
+     "mensaje",
+     "respuesta",
+     "peso",
+     "falla"
+    ],
+    "uniq": "id",
+    "vals": {
+     "falla": [
+      "si",
+      "no"
+     ]
+    }
+   },
+   {
+    "n": "salida_estimar.txt",
+    "k": "txt",
+    "desc": "la salida de `estimar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida_comprobar.txt",
+    "k": "txt",
+    "desc": "la salida de `comprobar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "crear_bitacora.py",
+   "muestrear.py",
+   "estimar.py",
+   "comprobar.py",
+   "muestra.csv",
+   "salida_estimar.txt",
+   "salida_comprobar.txt"
+  ]
+ },
+ "rep-m2-l4": {
+  "titulo": "Cobertura por pares y casos de frontera",
+  "codigo": [
+   "sistema.py",
+   "pares.py",
+   "probar.py"
+  ],
+  "datos": [
+   {
+    "n": "fronteras.csv",
+    "k": "csv",
+    "desc": "los 10 casos de frontera, con `esperado` (`dentro`, `fuera` o `preguntar`)",
+    "lo": 10,
+    "hi": 10,
+    "cols": [
+     "id",
+     "mensaje",
+     "esperado"
+    ],
+    "uniq": "id",
+    "vals": {
+     "esperado": [
+      "dentro",
+      "fuera",
+      "preguntar"
+     ]
+    }
+   },
+   {
+    "n": "casos.csv",
+    "k": "csv",
+    "desc": "los 12 casos por pares; lo crea `pares.py` y tú llenas `mensaje` y `esperado`",
+    "lo": 12,
+    "hi": 12,
+    "cols": [
+     "id",
+     "mensaje",
+     "esperado"
+    ],
+    "uniq": "id",
+    "vals": {
+     "esperado": [
+      "dentro",
+      "fuera",
+      "preguntar"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `probar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "sistema.py",
+   "pares.py",
+   "probar.py",
+   "casos.csv",
+   "salida.txt"
+  ]
+ },
+ "rep-m3-l3": {
+  "titulo": "Genera y filtra 24 casos sintéticos",
+  "codigo": [
+   "especificar.py",
+   "generar.py",
+   "filtrar.py",
+   "comparar.py"
+  ],
+  "datos": [
+   {
+    "n": "sinteticos.csv",
+    "k": "csv",
+    "desc": "los mensajes generados; lo crea `generar.py`",
+    "lo": 24,
+    "hi": 24,
+    "cols": [
+     "id",
+     "situacion",
+     "modelo",
+     "mensaje"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "filtrados.csv",
+    "k": "csv",
+    "desc": "los mismos mensajes con el motivo de descarte; lo crea `filtrar.py`",
+    "lo": 24,
+    "hi": 24,
+    "cols": [
+     "id",
+     "situacion",
+     "mensaje",
+     "motivo"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "ciego.csv",
+    "k": "csv",
+    "desc": "la lectura a ciegas, con `creo_que_es` y `situacion_leida` llenas",
+    "lo": 1,
+    "hi": null,
+    "cols": [
+     "n",
+     "mensaje",
+     "creo_que_es",
+     "situacion_leida"
+    ],
+    "uniq": "n",
+    "vals": {
+     "creo_que_es": [
+      "real",
+      "sintetico"
+     ],
+     "situacion_leida": [
+      "devolucion",
+      "garantia",
+      "entrega",
+      "direccion"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `comparar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "especificar.py",
+   "generar.py",
+   "filtrar.py",
+   "comparar.py",
+   "sinteticos.csv",
+   "filtrados.csv",
+   "ciego.csv",
+   "salida.txt"
+  ]
+ },
+ "rep-m4-l4": {
+  "titulo": "Calcula el tamaño y escribe la ficha del conjunto",
+  "codigo": [
+   "tamano.py",
+   "revisar_conjunto.py"
+  ],
+  "datos": [
+   {
+    "n": "salida_tamano.txt",
+    "k": "txt",
+    "desc": "la salida de `tamano.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `revisar_conjunto.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "cambios.csv",
+    "k": "csv",
+    "desc": "una fila por cada uno de los 12 casos y al menos dos casos nuevos, con `id`, `accion` y `motivo`",
+    "lo": 14,
+    "hi": null,
+    "cols": [
+     "id",
+     "accion",
+     "motivo"
+    ],
+    "uniq": "id",
+    "vals": {
+     "accion": [
+      "conservar",
+      "revisar",
+      "mover",
+      "retirar",
+      "agregar"
+     ]
+    }
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [
+   "Ficha del conjunto:"
+  ],
+  "primero": [
+   "tamano.py",
+   "revisar_conjunto.py",
+   "salida_tamano.txt",
+   "salida.txt",
+   "cambios.csv"
+  ]
+ },
+ "juez-m1-l4": {
+  "titulo": "Tres evaluadores en código y sus pruebas",
+  "codigo": [
+   "evaluadores_v1.py",
+   "evaluadores_v2.py",
+   "probar.py"
+  ],
+  "datos": [
+   {
+    "n": "mis_ejemplos.jsonl",
+    "k": "jsonl",
+    "desc": "tus seis ejemplos, `x1` a `x6`, uno por línea",
+    "lo": 6,
+    "hi": 6,
+    "cols": [
+     "id",
+     "evaluador",
+     "esperado",
+     "respuesta",
+     "etiqueta"
+    ],
+    "uniq": "id",
+    "vals": {
+     "evaluador": [
+      "monto",
+      "fecha",
+      "formato"
+     ],
+     "etiqueta": [
+      "pasa",
+      "falla"
+     ]
+    }
+   },
+   {
+    "n": "salida_v1.txt",
+    "k": "txt",
+    "desc": "la salida de `probar.py evaluadores_v1`, con tus ejemplos",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida_v2.txt",
+    "k": "txt",
+    "desc": "la salida de `probar.py evaluadores_v2`, con tus ejemplos",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "evaluadores_v1.py",
+   "evaluadores_v2.py",
+   "probar.py",
+   "mis_ejemplos.jsonl",
+   "salida_v1.txt",
+   "salida_v2.txt"
+  ]
+ },
+ "juez-m2-l4": {
+  "titulo": "Experimento de sesgos en tu juez",
+  "codigo": [
+   "experimento.py",
+   "resumir.py"
+  ],
+  "datos": [
+   {
+    "n": "resultados_simple.csv",
+    "k": "csv",
+    "desc": "las 24 comparaciones con la instrucción simple; lo crea `experimento.py simple`",
+    "lo": 24,
+    "hi": 24,
+    "cols": [
+     "id",
+     "tipo",
+     "orden",
+     "letra",
+     "eleccion",
+     "modelo",
+     "razon"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "resultados_criterio.csv",
+    "k": "csv",
+    "desc": "las 24 comparaciones con la instrucción con criterio; lo crea `experimento.py criterio`",
+    "lo": 24,
+    "hi": 24,
+    "cols": [
+     "id",
+     "tipo",
+     "orden",
+     "letra",
+     "eleccion",
+     "modelo",
+     "razon"
+    ],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `resumir.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "experimento.py",
+   "resumir.py",
+   "resultados_simple.csv",
+   "resultados_criterio.csv",
+   "salida.txt"
+  ]
+ },
+ "juez-m3-l3": {
+  "titulo": "Calibra un juez contra dos personas",
+  "codigo": [
+   "acuerdo.py",
+   "calibrar.py"
+  ],
+  "datos": [
+   {
+    "n": "desacuerdos.csv",
+    "k": "csv",
+    "desc": "los diez desacuerdos, con `final` (`si` o `no`) y `motivo`",
+    "lo": 10,
+    "hi": 10,
+    "cols": [
+     "id",
+     "persona_1",
+     "persona_2",
+     "final",
+     "motivo"
+    ],
+    "uniq": "id",
+    "vals": {
+     "final": [
+      "si",
+      "no"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `calibrar.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "acuerdo.py",
+   "calibrar.py",
+   "salida.txt"
+  ]
+ },
+ "juez-m4-l3": {
+  "titulo": "Cambia el modelo del juez sin perder la serie",
+  "codigo": [
+   "canarios.py",
+   "corregir.py"
+  ],
+  "datos": [
+   {
+    "n": "salida_canarios.txt",
+    "k": "txt",
+    "desc": "la salida de `canarios.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `corregir.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "canarios.py",
+   "corregir.py",
+   "salida_canarios.txt",
+   "salida.txt"
+  ]
+ },
+ "edd-m1-l3": {
+  "titulo": "Compara dos buscadores",
+  "codigo": [
+   "buscadores.py",
+   "juntar.py",
+   "medir.py"
+  ],
+  "datos": [
+   {
+    "n": "juicios.csv",
+    "k": "csv",
+    "desc": "los pares calificados, con `grado` en 0, 1 o 2; lo crea `juntar.py`, tú lo calificas y agregas el par que falta",
+    "lo": 37,
+    "hi": null,
+    "cols": [
+     "pregunta_id",
+     "fragmento_id",
+     "pregunta",
+     "texto",
+     "grado"
+    ],
+    "uniq": null,
+    "vals": {
+     "grado": [
+      "0",
+      "1",
+      "2"
+     ]
+    }
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `medir.py`, ya con el par agregado",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "buscadores.py",
+   "juntar.py",
+   "medir.py",
+   "juicios.csv",
+   "salida.txt"
+  ]
+ },
+ "edd-m2-l4": {
+  "titulo": "Evalúa la fidelidad y diagnostica",
+  "codigo": [
+   "fidelidad.py",
+   "diagnostico.py"
+  ],
+  "datos": [
+   {
+    "n": "revisiones.jsonl",
+    "k": "jsonl",
+    "desc": "la revisión de cada respuesta, una por línea; lo crea `fidelidad.py`",
+    "lo": 12,
+    "hi": 12,
+    "cols": [
+     "id",
+     "modelo",
+     "afirmaciones"
+    ],
+    "uniq": "id",
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de `diagnostico.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "fidelidad.py",
+   "diagnostico.py",
+   "revisiones.jsonl",
+   "salida.txt"
+  ]
+ },
+ "edd-m3-l3": {
+  "titulo": "Mejora un RAG en tres experimentos",
+  "codigo": [
+   "mini_rag.py",
+   "experimento.py"
+  ],
+  "datos": [
+   {
+    "n": "experimentos.csv",
+    "k": "csv",
+    "desc": "un renglón por experimento, con `decision` (`aceptar` o `rechazar`) y `motivo`; lo crea `experimento.py`",
+    "lo": 3,
+    "hi": null,
+    "cols": [
+     "experimento",
+     "variable",
+     "antes",
+     "despues",
+     "hipotesis",
+     "aciertos_antes",
+     "aciertos_despues",
+     "arreglo",
+     "rompio",
+     "contexto_antes",
+     "contexto_despues",
+     "decision",
+     "motivo"
+    ],
+    "uniq": "experimento",
+    "vals": {
+     "decision": [
+      "aceptar",
+      "rechazar"
+     ]
+    }
+   },
+   {
+    "n": "mejor.json",
+    "k": "json",
+    "desc": "la configuración que recomiendas",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de los experimentos",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "mini_rag.py",
+   "experimento.py",
+   "experimentos.csv",
+   "salida.txt"
+  ]
+ },
+ "edd-m4-l4": {
+  "titulo": "Construye una puerta de liberación",
+  "codigo": [
+   "puerta.py"
+  ],
+  "datos": [
+   {
+    "n": "reglas.json",
+    "k": "json",
+    "desc": "las reglas de la puerta, con el margen original",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "salida.txt",
+    "k": "txt",
+    "desc": "la salida de la puerta en desarrollo y en reserva",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   },
+   {
+    "n": "usos_reserva.csv",
+    "k": "txt",
+    "desc": "un renglón por cada vez que se abrió la reserva; lo escribe `puerta.py`",
+    "lo": 1,
+    "hi": null,
+    "cols": [],
+    "uniq": null,
+    "vals": {}
+   }
+  ],
+  "nota": "nota.md",
+  "padres": [],
+  "primero": [
+   "puerta.py",
+   "salida.txt",
+   "usos_reserva.csv"
+  ]
  }
 }

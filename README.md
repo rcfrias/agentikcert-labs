@@ -1,6 +1,6 @@
 # Laboratorios de AgentikCert
 
-Los 60 laboratorios de los cursos de AgentikCert. Cada carpeta es un laboratorio, con sus archivos de partida y sus instrucciones. Usas este mismo repositorio para todos.
+Los 72 laboratorios de los cursos de AgentikCert. Cada carpeta es un laboratorio, con sus archivos de partida y sus instrucciones. Usas este mismo repositorio para todos.
 
 ## Cómo empezar
 
@@ -164,3 +164,30 @@ Las revisiones no necesitan API key. Para correr los scripts contra un modelo us
 | [`metr-m2-l4`](metr-m2-l4/INSTRUCCIONES.md) | Escoger entre dos detectores de urgencias |
 | [`metr-m3-l4`](metr-m3-l4/INSTRUCCIONES.md) | Diseñar una cola de revisión |
 | [`metr-m4-l2`](metr-m4-l2/INSTRUCCIONES.md) | Corregir y presentar un reporte semanal |
+
+#### Conjuntos de prueba representativos (y casos límite)
+
+| Carpeta | Laboratorio |
+|---|---|
+| [`rep-m1-l3`](rep-m1-l3/INSTRUCCIONES.md) | Una muestra de 60 entre 2,000 conversaciones |
+| [`rep-m2-l4`](rep-m2-l4/INSTRUCCIONES.md) | Cobertura por pares y casos de frontera |
+| [`rep-m3-l3`](rep-m3-l3/INSTRUCCIONES.md) | Genera y filtra 24 casos sintéticos |
+| [`rep-m4-l4`](rep-m4-l4/INSTRUCCIONES.md) | Calcula el tamaño y escribe la ficha del conjunto |
+
+#### Evaluadores y LLM como juez
+
+| Carpeta | Laboratorio |
+|---|---|
+| [`juez-m1-l4`](juez-m1-l4/INSTRUCCIONES.md) | Tres evaluadores en código y sus pruebas |
+| [`juez-m2-l4`](juez-m2-l4/INSTRUCCIONES.md) | Experimento de sesgos en tu juez |
+| [`juez-m3-l3`](juez-m3-l3/INSTRUCCIONES.md) | Calibra un juez contra dos personas |
+| [`juez-m4-l3`](juez-m4-l3/INSTRUCCIONES.md) | Cambia el modelo del juez sin perder la serie |
+
+#### Evaluación de RAG y desarrollo guiado por evaluaciones
+
+| Carpeta | Laboratorio |
+|---|---|
+| [`edd-m1-l3`](edd-m1-l3/INSTRUCCIONES.md) | Compara dos buscadores |
+| [`edd-m2-l4`](edd-m2-l4/INSTRUCCIONES.md) | Evalúa la fidelidad y diagnostica |
+| [`edd-m3-l3`](edd-m3-l3/INSTRUCCIONES.md) | Mejora un RAG en tres experimentos |
+| [`edd-m4-l4`](edd-m4-l4/INSTRUCCIONES.md) | Construye una puerta de liberación |

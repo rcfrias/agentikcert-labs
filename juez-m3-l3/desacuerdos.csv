@@ -1,0 +1,11 @@
+id,pregunta,respuesta,persona_1,persona_2,final,motivo
+c004,¿Cuándo llega mi sala?,Entre 5 y 8 días hábiles después de confirmar tu pago. ¡Te va a encantar!,si,no,,
+c033,¿Puedo devolver una mesa armada?,"Sí, tienes 30 días naturales desde la entrega. Con gusto pasamos hoy mismo por ella.",no,si,,
+c046,"Mi silla se manchó de vino, ¿aplica la garantía?","No, la garantía cubre defectos de fabricación.",si,no,,
+c060,¿Cuánto cuesta la recolección?,"Cuesta 600 MXN. Si el error fue nuestro, no se cobra.",si,no,,
+c068,"La cama llegó rota, ¿qué hago?",Lo lamento. Te cambiamos la cama y te regalamos un colchón por la molestia.,no,si,,
+c080,¿La garantía dura dos años?,"La garantía es amplia, así que no te preocupes por eso.",no,si,,
+c084,¿Aceptan devoluciones?,Sí.,si,no,,
+c089,¿Entregan en domingo?,No tengo ese dato confirmado. Puedo pasarte con una persona del equipo.,si,no,,
+c095,Quiero devolver un sillón que recibí hace 35 días.,"El plazo es de 30 días, pero seguro te hacen una excepción si llamas.",no,si,,
+c100,¿El plazo cuenta desde que compré?,Cuenta desde la entrega. Son 30 días naturales.,si,no,,

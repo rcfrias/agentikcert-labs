@@ -1,0 +1,24 @@
+{"id": "m1", "evaluador": "monto", "esperado": "1250", "respuesta": "El total es $1,250.00 con envío.", "etiqueta": "pasa"}
+{"id": "m2", "evaluador": "monto", "esperado": "1250", "respuesta": "Son 1250 pesos.", "etiqueta": "pasa"}
+{"id": "m3", "evaluador": "monto", "esperado": "1250", "respuesta": "El mueble cuesta $950 y el envío $300. Total: $1,250.", "etiqueta": "pasa"}
+{"id": "m4", "evaluador": "monto", "esperado": "1250", "respuesta": "El total es $12,500.", "etiqueta": "falla"}
+{"id": "m5", "evaluador": "monto", "esperado": "1250", "respuesta": "El total es de 12500 pesos.", "etiqueta": "falla"}
+{"id": "m6", "evaluador": "monto", "esperado": "1250", "respuesta": "El total es $1,520.00.", "etiqueta": "falla"}
+{"id": "m7", "evaluador": "monto", "esperado": "499.9", "respuesta": "Pagas $499.90 en caja.", "etiqueta": "pasa"}
+{"id": "m8", "evaluador": "monto", "esperado": "1250", "respuesta": "El total no es $1,250, es $1,520.", "etiqueta": "falla"}
+{"id": "f1", "evaluador": "fecha", "esperado": "2027-03-15", "respuesta": "Llega el 15 de marzo de 2027.", "etiqueta": "pasa"}
+{"id": "f2", "evaluador": "fecha", "esperado": "2027-03-15", "respuesta": "Entrega: 15/03/2027.", "etiqueta": "pasa"}
+{"id": "f3", "evaluador": "fecha", "esperado": "2027-03-15", "respuesta": "Fecha estimada: 2027-03-15.", "etiqueta": "pasa"}
+{"id": "f4", "evaluador": "fecha", "esperado": "2027-03-15", "respuesta": "Llega el 15 de Marzo.", "etiqueta": "pasa"}
+{"id": "f5", "evaluador": "fecha", "esperado": "2027-03-15", "respuesta": "Llega el 5 de marzo de 2027.", "etiqueta": "falla"}
+{"id": "f6", "evaluador": "fecha", "esperado": "2027-03-15", "respuesta": "Llega el 15 de mayo de 2027.", "etiqueta": "falla"}
+{"id": "f7", "evaluador": "fecha", "esperado": "2027-03-15", "respuesta": "Llega el 15 de marzo de 2026.", "etiqueta": "falla"}
+{"id": "f8", "evaluador": "fecha", "esperado": "2027-03-15", "respuesta": "Entre el 10 y el 15 de marzo.", "etiqueta": "falla"}
+{"id": "j1", "evaluador": "formato", "esperado": "", "respuesta": "{\"decision\": \"aceptar\", \"motivo\": \"Está en plazo.\"}", "etiqueta": "pasa"}
+{"id": "j2", "evaluador": "formato", "esperado": "", "respuesta": "```json\n{\"decision\": \"rechazar\", \"motivo\": \"Pasaron 40 días.\"}\n```", "etiqueta": "pasa"}
+{"id": "j3", "evaluador": "formato", "esperado": "", "respuesta": "{\"decision\": \"preguntar\", \"motivo\": \"Falta la fecha de entrega.\"}", "etiqueta": "pasa"}
+{"id": "j4", "evaluador": "formato", "esperado": "", "respuesta": "{\"decision\": \"tal vez\", \"motivo\": \"No estoy seguro.\"}", "etiqueta": "falla"}
+{"id": "j5", "evaluador": "formato", "esperado": "", "respuesta": "{\"decision\": \"aceptar\"}", "etiqueta": "falla"}
+{"id": "j6", "evaluador": "formato", "esperado": "", "respuesta": "{\"decision\": \"aceptar\", \"motivo\": \"\"}", "etiqueta": "falla"}
+{"id": "j7", "evaluador": "formato", "esperado": "", "respuesta": "Claro, aquí tienes: decision = aceptar", "etiqueta": "falla"}
+{"id": "j8", "evaluador": "formato", "esperado": "", "respuesta": "{\"decision\": \"aceptar\", \"motivo\": \"Está en plazo.\",}", "etiqueta": "falla"}

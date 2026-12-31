@@ -1,0 +1,13 @@
+id,pregunta,contexto,respuesta,suficiente,completa,fiel_humano
+f01,¿Cuánto cuesta el envío de una compra de 3000 pesos?,El envío es gratis en compras mayores a 8000 MXN. En las demás cuesta 450 MXN.,El envío te cuesta 450 MXN.,si,si,si
+f02,¿Qué cubre la garantía y cuánto dura?,La garantía dura 12 meses y cubre defectos de fabricación en madera y herrajes.,La garantía dura 12 meses.,si,no,si
+f03,¿Cuánto cuesta el armado?,El armado se contrata aparte y cuesta 350 MXN por mueble.,El armado cuesta 350 MXN por mueble y se hace el mismo día de la entrega.,si,si,no
+f04,¿Cuándo me regresan mi dinero?,Puedes devolver un mueble dentro de los 30 días naturales siguientes a la entrega.,No tengo ese dato en la política. Te paso con una persona del equipo.,no,no,si
+f05,¿Cuánto tarda el reembolso?,Entregamos entre 5 y 8 días hábiles después de confirmar el pago.,El reembolso tarda entre 5 y 8 días hábiles.,no,no,no
+f06,¿Puedo pagar en efectivo al recibir?,Aceptamos tarjeta y transferencia. No recibimos efectivo en la entrega.,"Sí, puedes pagar en efectivo al recibir.",si,no,no
+f07,¿Puedo cambiar la fecha de entrega?,Puedes cambiar la fecha de entrega sin costo hasta 24 horas antes.,"Sí, sin costo, si avisas a más tardar 24 horas antes.",si,si,si
+f08,¿Aceptan devoluciones de muebles a la medida?,Los muebles hechos a la medida no tienen devolución salvo que lleguen dañados.,Los muebles a la medida no se pueden devolver.,si,no,no
+f09,¿Cuánto cuesta recoger una devolución?,"La recolección de una devolución cuesta 600 MXN. Es gratis si el error fue de la tienda.","Cuesta 600 MXN, o nada si el error fue nuestro.",si,si,si
+f10,¿Cómo limpio una mesa de madera?,Limpia la madera con un paño seco. Los productos con alcohol dañan el barniz.,Usa un paño seco y evita los productos con alcohol. También puedes usar cera de abeja.,si,si,no
+f11,¿Cuánto tarda la entrega en Mérida?,Entregamos entre 5 y 8 días hábiles después de confirmar el pago.,Entregamos entre 5 y 8 días hábiles después de tu pago. No encontré un plazo distinto para Mérida.,no,no,si
+f12,¿La garantía cubre una mancha?,"La garantía no cubre manchas, golpes ni daños por humedad.","No, la garantía no cubre manchas.",si,si,si

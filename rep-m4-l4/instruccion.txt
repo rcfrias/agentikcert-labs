@@ -1,0 +1,4 @@
+Contesta mensajes de clientes de Muebles Doña Lupe con las políticas vigentes.
+Ejemplos de mensajes y cómo clasificarlos:
+- Se despegó una pata de la silla a los ocho meses. ¿Qué hago?
+- Ya pagué mi comedor. ¿Cuándo me llega?

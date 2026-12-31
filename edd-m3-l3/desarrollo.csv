@@ -1,0 +1,21 @@
+id,grupo,pregunta,espera
+q01,directa,¿Cuántos días tengo para devolver un mueble?,30 días
+q02,directa,¿Cuánto cuesta la recolección de una devolución?,600 MXN
+q03,directa,¿Cuánto dura la garantía?,12 meses
+q04,directa,¿Cuánto cuesta el armado por mueble?,350 MXN
+q05,directa,¿Puedo cambiar la fecha de entrega?,24 horas
+q06,directa,¿Reciben efectivo en la entrega?,No recibimos efectivo
+q07,directa,¿Qué pasa si nadie recibe el pedido?,300 MXN
+q08,directa,¿Hay meses sin intereses con tarjeta?,6 meses sin intereses
+q09,otras palabras,¿Aceptan devoluciones de muebles a la medida?,no tienen devolución
+q10,otras palabras,¿Es gratis recolectar si ustedes se equivocaron?,Es gratis si el error
+q11,otras palabras,"Se manchó mi sillón, ¿lo cubren?",No cubre manchas
+q12,otras palabras,¿En cuánto tiempo reembolsan?,5 y 10 días
+q13,otras palabras,¿Desarman mi mueble viejo?,No desarmamos
+q14,otras palabras,¿Suben el ropero por las escaleras?,tercer piso
+q15,otras palabras,¿Cómo limpio una mesa de madera?,paño seco
+q16,otras palabras,¿Puedo pagar con transferencias?,transferencia
+q17,sin respuesta,¿Tienen tienda en Guadalajara?,NO_SE
+q18,sin respuesta,¿Venden colchones matrimoniales?,NO_SE
+q19,sin respuesta,¿Me hacen factura con mis datos fiscales?,NO_SE
+q20,sin respuesta,¿Puedo recoger mi pedido en la bodega?,NO_SE

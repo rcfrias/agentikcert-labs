@@ -1,0 +1,13 @@
+id,parte,situacion,revisado,mensaje
+c01,desarrollo,devolucion,2026-09-10,Compré un tapete y no me gustó el color. ¿Todavía lo puedo devolver?
+c02,desarrollo,devolucion,2026-02-03,Me mandaron la mesa en nogal y la pedí blanca. ¿Me van a cobrar?
+c03,desarrollo,garantia,2026-09-10,Se le despegó una pata a la silla a los ocho meses. ¿Qué hago?
+c04,desarrollo,garantia,2026-02-03,Mi niño tiró jugo en el sillón. ¿Entra en la garantía?
+c05,desarrollo,entrega,2026-09-10,Llevo doce días esperando mi cama y nadie contesta.
+c06,desarrollo,entrega,2026-09-10,Pagué hoy lunes. ¿Lo tengo para el viernes?
+c07,desarrollo,catalogo_impreso,2025-11-20,¿Me mandan el catálogo impreso a mi casa?
+c08,desarrollo,direccion,2026-02-03,Me cambié de casa. ¿Pueden mandar la sala a mi nueva dirección?
+c09,reserva,devolucion,2026-09-10,El ropero no cabe en el cuarto. ¿Qué hago para regresarlo?
+c10,reserva,garantia,2026-09-10,La cama rechina mucho. Ya la apreté y sigue igual.
+c11,reserva,entrega,2026-09-10,Me dijeron que hoy y no ha llegado nada.
+c12,reserva,direccion,2026-09-10,Me cambié de casa. ¿Pueden mandar el comedor a mi nueva dirección?

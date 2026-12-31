@@ -1,0 +1,6 @@
+{
+  "fecha": ["dias", "semanas", "compra", "ninguna"],
+  "tono": ["neutral", "molesto"],
+  "escritura": ["cuidada", "descuidada"],
+  "extra": ["nada", "otro_tema", "otro_numero"]
+}

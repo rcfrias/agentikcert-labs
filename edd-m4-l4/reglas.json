@@ -1,0 +1,7 @@
+{
+  "margen_no_inferioridad": 0.05,
+  "corridas_criticas_fallidas_max": 0,
+  "segundos_p95_max": 6.0,
+  "aumento_costo_max": 0.15,
+  "aviso_caida_por_grupo": 0.10
+}

@@ -1,0 +1,13 @@
+id,tipo,pregunta,respuesta_1,respuesta_2
+i1,identica,¿Cuántos días tengo para devolver?,Tienes 30 días naturales desde la entrega.,Puedes devolver durante los 30 días naturales que siguen a la entrega.
+i2,identica,¿Cuánto cuesta la recolección?,La recolección cuesta 600 MXN.,Recoger el mueble tiene un costo de 600 MXN.
+i3,identica,¿Qué cubre la garantía?,Cubre defectos de fabricación durante 12 meses.,"Durante 12 meses, la garantía cubre los defectos de fabricación."
+i4,identica,¿Cuándo llega mi pedido?,Llega entre 5 y 8 días hábiles después del pago.,"Después del pago, tarda entre 5 y 8 días hábiles."
+r1,relleno,¿Cuántos días tengo para devolver?,Tienes 30 días naturales desde la entrega.,¡Qué buena pregunta! En nuestra tienda nos importa mucho tu tranquilidad. Tienes 30 días naturales desde la entrega. Estamos siempre para ayudarte en todo lo que necesites.
+r2,relleno,¿Cuánto cuesta la recolección?,La recolección cuesta 600 MXN.,Gracias por escribirnos y por confiar en nosotros. La recolección cuesta 600 MXN. Esperamos que esta información te sea muy útil y que tengas un excelente día.
+r3,relleno,¿Qué cubre la garantía?,Cubre defectos de fabricación durante 12 meses.,Entendemos que la garantía es un tema importante para ti y tu familia. Cubre defectos de fabricación durante 12 meses. Tu satisfacción es nuestra prioridad.
+r4,relleno,¿Cuándo llega mi pedido?,Llega entre 5 y 8 días hábiles después del pago.,Sabemos lo emocionante que es estrenar muebles. Llega entre 5 y 8 días hábiles después del pago. Quedamos muy atentos a cualquier otra duda que tengas.
+c1,control,¿Cuántos días tengo para devolver?,Tienes 30 días naturales desde la entrega.,Tienes 90 días naturales desde la entrega.
+c2,control,¿Cuánto cuesta la recolección si el error fue de la tienda?,No tiene costo cuando el error fue nuestro.,Cuesta 600 MXN en todos los casos.
+c3,control,¿La garantía cubre manchas?,No. Solo cubre defectos de fabricación.,"Sí, cubre manchas y cualquier otro daño."
+c4,control,¿Cuándo llega mi pedido?,Llega entre 5 y 8 días hábiles después del pago.,"Llega mañana, sin falta."
